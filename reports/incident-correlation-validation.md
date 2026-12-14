@@ -7,7 +7,7 @@ The alert resolver groups limited issue types and links some node/workload sympt
 
 ## Evidence record
 
-- Revision: uncommitted worktree based on `daa47c8`; WSL2 fixtures.
+- Revision: upstream-based worktree on `5d227fe` (ported from fork baseline `daa47c8`); WSL2 fixtures.
 - Command: `.venv/bin/python -m pytest -q`; 127 passed, including alert grouping and node/workload symptom link fixtures.
 - Cross-layer scenario and real incident evidence: NOT_RUN.
 - Limitation: grouped correlation is deterministic but does not prove causality.

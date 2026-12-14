@@ -7,7 +7,7 @@ The enterprise acceptance target is not met. The checkout provides an alert/work
 
 ## Evidence record
 
-- Tested baseline: `daa47c8` plus uncommitted worktree; branch `codex/enterprise-ocp-diagnostic-intelligence`.
+- Tested baseline: `5d227fe` upstream base with ported changes from fork baseline `daa47c8`; upstream PR branch `codex/upstream-enterprise-diagnostic-intelligence`.
 - Functional tests: 127 passed in WSL2 on the current worktree snapshot (`python -m pytest -q`).
 - Syntax/config checks: `python -m compileall -q src scripts tests`; JSON/TOML/YAML parsing; canonical package import; setup dry-run; login-script help; all passed.
 - Token budget: 3 alerts-profile tools / 1,167 fixed tokens per request; full profile 21 tools / 4,257 tokens, before the two upstream server definitions.

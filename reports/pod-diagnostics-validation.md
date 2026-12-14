@@ -7,7 +7,7 @@ Pod-state summaries, previous logs, event evidence, redaction, and exact-contain
 
 ## Evidence record
 
-- Revision: uncommitted worktree based on `daa47c8`; WSL2 fixture suite.
+- Revision: upstream-based worktree on `5d227fe` (ported from fork baseline `daa47c8`); WSL2 fixture suite.
 - Command: `.venv/bin/python -m pytest -q`; 127 passed.
 - Result includes previous-log redaction and a multi-container fixture proving an unrelated exit 137 does not receive an OOM limit proposal.
 - NOT_IMPLEMENTED: complete init/sidecar coverage, all probe types, runtime-specific memory analysis, historical leak estimation, live cluster validation.

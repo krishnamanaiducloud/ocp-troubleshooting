@@ -7,7 +7,7 @@ The OpenShift Route→Service→Endpoints→Pods path has fixture coverage. DNS,
 
 ## Evidence record
 
-- Revision: uncommitted worktree based on `daa47c8`; WSL2 fake `oc` tests.
+- Revision: upstream-based worktree on `5d227fe` (ported from fork baseline `daa47c8`); WSL2 fake `oc` tests.
 - Command: `.venv/bin/python -m pytest -q`; 127 passed, including Route targetPort and readiness fixtures.
 - No live DNS/TLS/network policy probe or OpenShift integration test ran.
 

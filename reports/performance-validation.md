@@ -7,7 +7,7 @@ No workload-scale or performance benchmark was run for the MCP server.
 
 ## Evidence record
 
-- Tested baseline: `daa47c8` plus uncommitted worktree; WSL2 Python 3.14.
+- Tested baseline: `5d227fe` upstream base with ported changes from fork baseline `daa47c8`; WSL2 Python 3.14.
 - Performance commands: NOT_RUN. No 10/50/100-node, hundreds/thousands-of-pods, concurrency, request-count, CPU/memory, or latency benchmark was executed.
 - The 127-test functional suite and token-budget estimate do not measure runtime performance.
 - Blockers: representative sanitized scale fixtures and benchmark harness are not implemented.

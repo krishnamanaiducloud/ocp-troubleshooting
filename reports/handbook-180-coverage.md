@@ -1,4 +1,4 @@
-﻿# handbook 180 coverage
+# handbook 180 coverage
 
 **Status:** ID_EXTRACTION_VERIFIED; IMPLEMENTATION_COVERAGE_PARTIAL
 **Last reviewed:** 2026-12-13
@@ -21,7 +21,7 @@ The supplied local PDF was visually checked on page 3 and text-extracted across 
 - Coverage generation: local extraction script verified exactly 180 unique IDs in the range 1-180.
 - YAML validation: `.venv/bin/python .../validate_yaml.py` loaded the mapping and asserted exact ordered ID coverage.
 - Environment: WSL2, Python 3.14, PyYAML from the project virtual environment.
-- Implementation revision: uncommitted worktree based on `daa47c8`.
+- Implementation revision: upstream-based worktree on `5d227fe` (ported from fork baseline `daa47c8`).
 - Limitation: mapping status is a local source review, not proof of actual end-to-end scenario detection. No live cloud, host, cluster, CI/CD, database, or middleware test ran.
 
 ## Next evidence required

@@ -7,7 +7,7 @@ Basic Node readiness, pressure-condition, cordon, and `oc adm top` summaries are
 
 ## Evidence record
 
-- Revision: uncommitted worktree based on `daa47c8`; environment: WSL2 fixture suite.
+- Revision: upstream-based worktree on `5d227fe` (ported from fork baseline `daa47c8`); environment: WSL2 fixture suite.
 - Command: `.venv/bin/python -m pytest -q`; 127 passed, including the node summary fixture.
 - Result: fixture checks include worker `MemoryPressure` and node summary.
 - NOT_IMPLEMENTED: CPU pressure/PSI, disk/inodes, CRI-O/kubelet deep checks, network telemetry, hardware and live node tests.

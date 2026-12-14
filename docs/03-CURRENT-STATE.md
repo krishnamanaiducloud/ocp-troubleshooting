@@ -2,7 +2,7 @@
 
 **Last reviewed:** 2026-12-13
 
-The checkout was cloned from `https://github.com/krishnamanaiducloud/ocp-troubleshooting.git` at `daa47c8` (`main`) and work is on `codex/enterprise-ocp-diagnostic-intelligence`. Existing code provides Python MCP tools, `oc` read-only execution, monitoring GETs, alert analysis, basic workload/route diagnostics, setup scripts, and fixture tests.
+The fork work began at `krishnamanaiducloud/ocp-troubleshooting` commit `daa47c8`. The upstream PR branch is based on the parent repository `shoaibhussaini1/ocp-troubleshooting` commit `5d227fe`, preserving its `dev/test/prod` inventory. The branch is `codex/upstream-enterprise-diagnostic-intelligence`.
 
 Implemented in this worktree: warning alerts are in the default severity focus; OOM advice no longer chooses the first limited container or invents a fixed 1.5x memory target; runbooks now cover node, scheduling, storage, networking, config/secret references, dependencies, correlation limits, and recovery checks.
 

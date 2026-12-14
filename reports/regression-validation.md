@@ -1,4 +1,4 @@
-﻿# regression validation
+# regression validation
 
 **Status:** PASS_FIXTURE_SUITE
 **Last reviewed:** 2026-12-13
@@ -7,7 +7,7 @@ The repository's automated unit, fake-adapter, safety, setup, and MCP stdio regr
 
 ## Evidence record
 
-- Revision: uncommitted worktree based on `daa47c8`; WSL2 Python 3.14 local virtual environment.
+- Revision: upstream-based worktree on `5d227fe` (ported from fork baseline `daa47c8`); WSL2 Python 3.14 local virtual environment.
 - Command: `.venv/bin/python -m pytest -q` from repository root.
 - Result: 127 passed in 25.77 seconds, including workload configuration scenarios and safety checks.
 - MCP stdio is tested with subprocess/fake `oc`; this does not establish live cluster connectivity.

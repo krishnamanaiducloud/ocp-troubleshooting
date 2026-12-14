@@ -7,7 +7,7 @@ Implemented and fixture-tested: alert listing/resolution, basic pod/workload/Rou
 
 ## Evidence record
 
-- Tested revision: uncommitted worktree based on `daa47c8`.
+- Tested revision: upstream-based worktree on `5d227fe` (ported from fork baseline `daa47c8`).
 - Environment: WSL2, local Python 3.14 virtual environment, fake `oc`, fake monitoring HTTP server.
 - Command: `.venv/bin/python -m pytest -q` from repository root; 127 passed.
 - Remaining coverage gaps: typed states, broad node/scheduling/storage/network/config policies, database/middleware adapters, full incident correlation, real cluster validation.
